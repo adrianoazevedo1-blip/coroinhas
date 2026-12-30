@@ -5,14 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Escala dos Coroinhas</title>
   <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    @media print {
-      @page { size: A4 landscape; margin: 12mm; }
-      body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    }
-  </style>
   <script>
-    /* ===== SUAS CHAVES DO SUPABASE (edite aqui se um dia precisar) ===== */
+    /* Identidade padronizada (Pastoral/Catequese): azul petróleo/royal + dourado.
+       Remapeia as cores "blue" (navy) e "amber" (dourado) do Tailwind. */
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blue: {
+              50:"#eef1fa", 100:"#d5ddf2", 200:"#aec0e6", 300:"#7f96d6",
+              400:"#4f6ac0", 500:"#33499a", 600:"#26397c", 700:"#1e2d61",
+              800:"#17224f", 900:"#0f1a3e", 950:"#070e28"
+            },
+            amber: {
+              50:"#faf6ea", 100:"#f2e8c6", 200:"#e8d496", 300:"#dbbb60",
+              400:"#d2aa3e", 500:"#c8a24a", 600:"#ac8838", 700:"#8a6c2b",
+              800:"#6d5622", 900:"#5a461e", 950:"#332810"
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <script>
+    /* ===== SUAS CHAVES DO SUPABASE ===== */
     window.SUPABASE_URL = "https://hdunbgjlbypesrkhwtqe.supabase.co";
     window.SUPABASE_ANON_KEY = "sb_publishable_0by_lyzo0xtllGQbOfNoBQ_M3a2ZWYQ";
   </script>
